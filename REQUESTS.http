@@ -1,6 +1,25 @@
 ### Testar o servidor se estás de boas
-GET / HTTP/1.1
+PUT /teste?a=sdkhjfksdjfksd&b=2 HTTP/1.1
 Host: localhost:8080
 Accept: text/plain
+Accept-Language: pt-BR
+X-Ifrs-Curso: info
+
+algum conteúdo do body
+
+
+# GET / HTTP/1.1
+# VERBO/MÉTODO, EX: GET, POST, DELETE, PUT, PATCH, OPTIONS, HEADERS,...
+# / caminho (path)
+# query parameters ?curso=info&campus=Rio Grande
+# Headers (cabeçalhos) padronizados
+# códigos dos países ISO 3166, ex: BR
+# códigos das línguas ISO 639
+# "inventar" um cabeçalho, X-Algum-Texto: Algum Valor
 
 ### Outra Requisição
+GET /nomes HTTP/1.1
+Host: localhost:8080
+Accept: text/plain
+Accept-Language: it
+Authorization: Bearer super-secret-token
